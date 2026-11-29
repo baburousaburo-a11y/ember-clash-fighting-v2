@@ -189,7 +189,7 @@ function applyShot(shot) {
   startMatchSilent();
   if (shot === 'fight') {
     state = 'fight';
-    p1.x = 520; p2.x = 740;
+    p1.x = 500; p2.x = 760;
     p1.health = 72; p2.health = 58;
     p1.meter = 64; p2.meter = 40;
     p1.state = 'attack'; p1.attack = 'jab'; p1.attackPhase = 'active'; p1.attackTime = 0;
@@ -200,7 +200,7 @@ function applyShot(shot) {
     spawnFloatText(particles, c.x, c.y - 100, '-6', '#ffffff');
   } else if (shot === 'special') {
     state = 'fight';
-    p1.x = 500; p2.x = 730;
+    p1.x = 480; p2.x = 740;
     p1.health = 81; p2.health = 63;
     p1.meter = 0; p2.meter = 100;
     p1.state = 'attack'; p1.attack = 'special'; p1.attackPhase = 'active'; p1.attackTime = 0;
